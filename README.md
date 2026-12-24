@@ -7,7 +7,7 @@ Software engineer focused on apps and systems, from the interface down to the la
 ## Skills
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,ts,react,py,linux,androidstudio,git,github,cloudflare" alt="Flutter, Dart, TypeScript, React, Python, Linux, Android, Git, GitHub and Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,ts,react,py,rust,linux,androidstudio,git,github,cloudflare" alt="Flutter, Dart, TypeScript, React, Python, Rust, Linux, Android, Git, GitHub and Cloudflare" />
 </a>
 
 ## Connect with Me
