@@ -27,8 +27,8 @@ Software engineer focused on apps and systems, from the interface down to the la
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=youssef-mahesh&theme=tokyonight" alt="Youssef's GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=youssef-mahesh&theme=tokyonight&hide_border=true" alt="Youssef's GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=youssef-mahesh&theme=tokyonight" height="160" alt="Youssef's GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=youssef-mahesh&theme=tokyonight&hide_border=true" height="160" alt="Youssef's GitHub streak" />
 
 </div>
 
