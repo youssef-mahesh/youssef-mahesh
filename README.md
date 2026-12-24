@@ -8,12 +8,12 @@ Software engineer focused on apps and systems, from the interface down to the la
 
 ## Connect with Me
 
-[![Website](https://img.shields.io/badge/Website-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://youssef-mahesh.pages.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/youssef-mahesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white)](https://www.linkedin.com/in/youssef-mahesh/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/youssef-mahesh)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/youssef.mahesh)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@youssef.mahesh)
+[![Website](https://img.shields.io/badge/-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white&logoSize=20)](https://youssef-mahesh.pages.dev)
+[![GitHub](https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white&logoSize=20)](https://github.com/youssef-mahesh)
+[![LinkedIn](https://img.shields.io/badge/in-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/youssef-mahesh/)
+[![Hugging Face](https://img.shields.io/badge/-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black&logoSize=20)](https://huggingface.co/youssef-mahesh)
+[![Instagram](https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white&logoSize=20)](https://www.instagram.com/youssef.mahesh)
+[![TikTok](https://img.shields.io/badge/-000000?style=for-the-badge&logo=tiktok&logoColor=white&logoSize=20)](https://www.tiktok.com/@youssef.mahesh)
 
 ![Youssef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=youssef-mahesh&show_icons=true&theme=github_dark&disable_animations=true)
 
