@@ -2,12 +2,12 @@
 
 Software engineer focused on apps and systems, from the interface down to the layer underneath.
 
-[![Website](https://img.shields.io/badge/Website-youssef--mahesh.pages.dev-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://youssef-mahesh.pages.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-youssef--mahesh-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/youssef-mahesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-youssef--mahesh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-mahesh/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-youssef--mahesh-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/youssef-mahesh)
-[![Instagram](https://img.shields.io/badge/Instagram-youssef.mahesh-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/youssef.mahesh)
-[![TikTok](https://img.shields.io/badge/TikTok-youssef.mahesh-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@youssef.mahesh)
+[![Website](https://img.shields.io/badge/Website-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://youssef-mahesh.pages.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/youssef-mahesh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-mahesh/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/youssef-mahesh)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/youssef.mahesh)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@youssef.mahesh)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
