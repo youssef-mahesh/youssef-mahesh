@@ -32,6 +32,11 @@ Software engineer focused on apps and systems, from the interface down to the la
 
 </div>
 
+## Projects
+
+- **[HyperOS 4 Camera HAL Fix](https://github.com/youssef-mahesh/HyperOS4-fleur-camera-fix-for-redmi-note-11s)** - Magisk module & binary patches to fix the broken camera HAL on HyperOS 4 for Redmi Note 11S 4G (fleur / miel, MT6781).
+- **[Alfurkan Dataset](https://huggingface.co/datasets/youssef-mahesh/alfurkan_dataset)** - Static, file-based release of Qur'anic reference data: translations of the Qur'an in many languages, tafsir books in Arabic and in translation, and word-level linguistic resources (i'rab, morphology, qira'at, tajweed).
+
 ## Beyond Technology
 
 ### Intellectual & Creative Interests
