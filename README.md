@@ -15,7 +15,7 @@ Software engineer focused on apps and systems, from the interface down to the la
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/youssef.mahesh)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@youssef.mahesh)
 
-![Youssef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=youssef-mahesh&show_icons=true&theme=github_dark)
+![Youssef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=youssef-mahesh&show_icons=true&theme=github_dark&disable_animations=true)
 
 ## Beyond Technology
 
